@@ -1,4 +1,4 @@
-const API_KEY = 'd56183d14de0b954afcb2229ed5857a4'; // Replace with your API key
+const API_KEY = 'your api key'; // Replace with your API key
         let currentLat, currentLon;
         let map;
         let weatherLayer;
